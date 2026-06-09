@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "677285497244",
+    "project_id": "comprobante-pago",
+    "storage_bucket": "comprobante-pago.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:677285497244:android:2d90795e27e0e8323aa059",
+        "android_client_info": {
+          "package_name": "com.example.app_comprobantepago"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1Hi_M-crHXoia0attfJY-2eMyhsEU0yI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
